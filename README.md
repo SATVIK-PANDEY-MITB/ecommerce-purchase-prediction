@@ -1,8 +1,8 @@
-## 🧠 User Conversion Prediction Model
+##### 🧠 User Conversion Prediction Model
 
 Gradient Boosting & Deep Learning on Imbalanced Behavioral Data
 
-📌 Project Overview
+## 📌 Project Overview
 
 This project focuses on predicting user conversion behavior (purchase vs non-purchase) using large-scale historical user interaction data.
 
@@ -10,7 +10,7 @@ Rather than optimizing accuracy alone, the project emphasizes reliable probabili
 
 The work follows a complete end-to-end machine learning pipeline, from data understanding and feature engineering to model diagnostics and final model selection.
 
-🎯 Business Problem
+## 🎯 Business Problem
 
 In large e-commerce platforms, only a small fraction of users convert, leading to:
 
@@ -30,9 +30,10 @@ Higher conversion efficiency
 
 This project addresses these challenges using robust modeling, calibration, and evaluation techniques.
 
-📊 Dataset Description
 
-Rows: ~199,000 user interaction events
+## 📊 Dataset Description
+
+Raw dataset size (combined across months): ~2,000,000+ user interaction events
 
 Features: 49 raw features
 
@@ -46,7 +47,14 @@ Combination of session-level and user-level behavior
 
 Temporal, numerical, and categorical features
 
-🛠 Feature Engineering
+Data collected across multiple months (October 2019 – April 2020)
+
+Training Subset Used
+
+For efficient experimentation and model comparison, a representative subset (~200,000 rows) was used for training and evaluation.
+The subset preserves the real-world class imbalance and behavioral patterns, ensuring model validity while enabling faster iteration.
+
+## 🛠 Feature Engineering
 
 Extensive feature engineering was performed to better capture user intent and funnel progression.
 
@@ -58,7 +66,7 @@ View-to-cart conversion rate
 
 Cart-to-purchase conversion rate
 
-🔹 Behavioral Signals
+## 🔹 Behavioral Signals
 
 Unique product categories interacted with per user
 
@@ -68,7 +76,7 @@ Session timing features converted to UNIX timestamps
 
 These transformations significantly improved model signal quality and separability.
 
-⚖️ Class Imbalance Handling
+## ⚖️ Class Imbalance Handling
 
 Given the severe imbalance, different strategies were applied per model:
 
@@ -84,7 +92,7 @@ Neural Network: weighted loss via class_weight
 
 Model evaluation prioritized ROC-AUC, calibration, and threshold behavior instead of raw accuracy.
 
-🤖 Models Trained & Evaluated
+## 🤖 Models Trained & Evaluated
 Baseline Models
 
 Used for benchmarking and feature validation:
@@ -115,12 +123,14 @@ Calibration curves
 
 Brier score
 
-📈 Model Evaluation Summary
+## 📈 Model Evaluation Summary
 Model	ROC-AUC	Brier Score	Calibration	Production Ready
 XGBoost	~0.998	0.00187	Good	Yes
 LightGBM	~0.9984	0.00210	Excellent	Yes (Best)
 Neural Network	~0.50	—	Poor	No
-🧠 Key Findings
+
+
+## 🧠 Key Findings
 
 Gradient boosting models significantly outperform deep learning on imbalanced tabular data
 
@@ -130,7 +140,9 @@ Proper probability calibration is as important as raw predictive power
 
 Threshold tuning (instead of default 0.5) greatly improves business-aligned outcomes
 
-✅ Final Model Selection
+
+
+## ✅ Final Model Selection
 
 LightGBM was selected as the final model due to:
 
@@ -146,7 +158,8 @@ Stable and interpretable predictions
 
 This makes LightGBM the most suitable choice for real-world production use.
 
-📦 Model Persistence
+
+## 📦 Model Persistence
 
 The final trained model was saved using joblib for reproducibility and reuse:
 
@@ -155,7 +168,8 @@ conversion_lgbm_model.joblib
 
 Preprocessing objects (scalers, encoders) were saved separately where applicable, enabling seamless reuse for inference.
 
-🏁 Conclusion
+
+## 🏁 Conclusion
 
 This project demonstrates a production-oriented approach to user conversion prediction, emphasizing not just predictive performance but also calibration, interpretability, and business relevance.
 
