@@ -1,4 +1,4 @@
-##### 🧠 User Conversion Prediction Model
+# 🧠 User Conversion Prediction Model
 
 Gradient Boosting & Deep Learning on Imbalanced Behavioral Data
 
