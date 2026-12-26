@@ -1,0 +1,284 @@
+{
+  "task": {
+    "lookback_days": 14,
+    "horizon_days": 7,
+    "user_fraction": 0.05,
+    "train_cutoffs": [
+      "2019-10-15",
+      "2019-10-22",
+      "2019-10-29"
+    ],
+    "valid_cutoff": "2019-11-08",
+    "test_cutoff": "2019-11-24"
+  },
+  "data": {
+    "train": {
+      "rows": 266245,
+      "users": 141896,
+      "positives": 8806,
+      "positive_rate": 0.03307479952675168
+    },
+    "validation": {
+      "rows": 93866,
+      "users": 93866,
+      "positives": 2743,
+      "positive_rate": 0.029222508682590076
+    },
+    "test": {
+      "rows": 119839,
+      "users": 119839,
+      "positives": 3209,
+      "positive_rate": 0.026777593270971886
+    }
+  },
+  "selected_model": "LightGBM",
+  "validation": {
+    "Logistic Regression": {
+      "roc_auc": 0.7933944921212568,
+      "average_precision": 0.1901044270118281,
+      "brier": 0.025450702670765407,
+      "ece": 0.0017660446647048108,
+      "mean_predicted": 0.02981600468734321,
+      "precision_top_10pct": 0.14031705227077979,
+      "recall_top_10pct": 0.48880597014925375
+    },
+    "Random Forest": {
+      "roc_auc": 0.7888467611439978,
+      "average_precision": 0.1926306300112344,
+      "brier": 0.025372561695103737,
+      "ece": 0.0014318996816328508,
+      "mean_predicted": 0.029547828805305654,
+      "precision_top_10pct": 0.13817480719794345,
+      "recall_top_10pct": 0.48134328358208955
+    },
+    "Neural Network (MLP)": {
+      "roc_auc": 0.7843274365645309,
+      "average_precision": 0.19945318504172682,
+      "brier": 0.02529735529353841,
+      "ece": 0.0017429203069602793,
+      "mean_predicted": 0.029436549905212946,
+      "precision_top_10pct": 0.13817480719794345,
+      "recall_top_10pct": 0.48134328358208955
+    },
+    "XGBoost": {
+      "roc_auc": 0.7742304104477611,
+      "average_precision": 0.1902022335843259,
+      "brier": 0.025438166936791937,
+      "ece": 0.0021995633198793317,
+      "mean_predicted": 0.029387493370215918,
+      "precision_top_10pct": 0.1321765209940017,
+      "recall_top_10pct": 0.46044776119402986
+    },
+    "LightGBM": {
+      "roc_auc": 0.7867758096646267,
+      "average_precision": 0.2047982865033417,
+      "brier": 0.025193318358103112,
+      "ece": 0.0014469269565876778,
+      "mean_predicted": 0.029445636380940825,
+      "precision_top_10pct": 0.13688946015424164,
+      "recall_top_10pct": 0.47686567164179106
+    }
+  },
+  "test": {
+    "Logistic Regression": {
+      "roc_auc": 0.7809489179170508,
+      "average_precision": 0.15539202613383707,
+      "brier": 0.025202206084069895,
+      "ece": 0.010664115860353107,
+      "mean_predicted": 0.037441709131324996,
+      "precision_top_10pct": 0.11958608028039723,
+      "recall_top_10pct": 0.4465565596759115,
+      "roc_auc_ci": [
+        0.7714513565831534,
+        0.789925369545024
+      ],
+      "average_precision_ci": [
+        0.14536434833191758,
+        0.16890717148239573
+      ],
+      "ap_minus_selected_ci": [
+        -0.021172308927342818,
+        -0.00595905811851244
+      ],
+      "uncalibrated_brier": 0.20358051841362212,
+      "uncalibrated_ece": 0.39197759924776354,
+      "at_threshold": {
+        "threshold": 0.12225940198372738,
+        "precision": 0.15173157256434444,
+        "recall": 0.35088812714241197,
+        "f1": 0.21185324553151458,
+        "accuracy": 0.9300895367952002,
+        "tn": 110335,
+        "fp": 6295,
+        "fn": 2083,
+        "tp": 1126
+      }
+    },
+    "Random Forest": {
+      "roc_auc": 0.7796605670512073,
+      "average_precision": 0.15884473074347344,
+      "brier": 0.02430073229585006,
+      "ece": 0.0037120072422706083,
+      "mean_predicted": 0.030489600513242496,
+      "precision_top_10pct": 0.11633146958190771,
+      "recall_top_10pct": 0.4344032408850109,
+      "roc_auc_ci": [
+        0.7713285603250242,
+        0.7870387338987509
+      ],
+      "average_precision_ci": [
+        0.14825782043252234,
+        0.1711909433010954
+      ],
+      "ap_minus_selected_ci": [
+        -0.01693253074709167,
+        -0.005065523934365311
+      ],
+      "uncalibrated_brier": 0.15829832731595722,
+      "uncalibrated_ece": 0.3419891122088772,
+      "at_threshold": {
+        "threshold": 0.11100910274928032,
+        "precision": 0.1662628145386766,
+        "recall": 0.2779682143970084,
+        "f1": 0.20807091205971542,
+        "accuracy": 0.9433406487036774,
+        "tn": 112157,
+        "fp": 4473,
+        "fn": 2317,
+        "tp": 892
+      }
+    },
+    "Neural Network (MLP)": {
+      "roc_auc": 0.7763707368618662,
+      "average_precision": 0.16116694181065125,
+      "brier": 0.024354681790468888,
+      "ece": 0.006349150594906466,
+      "mean_predicted": 0.03312674386587835,
+      "precision_top_10pct": 0.1179170491529667,
+      "recall_top_10pct": 0.44032408850109067,
+      "roc_auc_ci": [
+        0.7668886334824518,
+        0.7846330651144452
+      ],
+      "average_precision_ci": [
+        0.1500585260858563,
+        0.1757921120531258
+      ],
+      "ap_minus_selected_ci": [
+        -0.014343890203473517,
+        -0.0024461359355547434
+      ],
+      "uncalibrated_brier": 0.02447156378108642,
+      "uncalibrated_ece": 0.00846380398912734,
+      "at_threshold": {
+        "threshold": 0.13354313875879778,
+        "precision": 0.17768344451182536,
+        "recall": 0.2739171081333749,
+        "f1": 0.21554683668464933,
+        "accuracy": 0.9466117040362486,
+        "tn": 112562,
+        "fp": 4068,
+        "fn": 2330,
+        "tp": 879
+      }
+    },
+    "XGBoost": {
+      "roc_auc": 0.7584578769941683,
+      "average_precision": 0.1587333988643468,
+      "brier": 0.024319041164756812,
+      "ece": 0.0036442714669385327,
+      "mean_predicted": 0.02969265589385441,
+      "precision_top_10pct": 0.11057331219227239,
+      "recall_top_10pct": 0.41290121533187907,
+      "roc_auc_ci": [
+        0.7488361862480947,
+        0.7663174585298933
+      ],
+      "average_precision_ci": [
+        0.1474222137420879,
+        0.1727604938450671
+      ],
+      "ap_minus_selected_ci": [
+        -0.014733211387518413,
+        -0.006367707948833059
+      ],
+      "uncalibrated_brier": 0.14716311154671624,
+      "uncalibrated_ece": 0.3157060437891653,
+      "at_threshold": {
+        "threshold": 0.12084514960019796,
+        "precision": 0.1891400363730839,
+        "recall": 0.22686195076347773,
+        "f1": 0.20629073391895722,
+        "accuracy": 0.9532539490483065,
+        "tn": 113509,
+        "fp": 3121,
+        "fn": 2481,
+        "tp": 728
+      }
+    },
+    "LightGBM": {
+      "roc_auc": 0.7747135196770787,
+      "average_precision": 0.1694857725178916,
+      "brier": 0.024186964014296798,
+      "ece": 0.004373042672792785,
+      "mean_predicted": 0.030830320748637015,
+      "precision_top_10pct": 0.11541350246182092,
+      "recall_top_10pct": 0.43097538173885946,
+      "roc_auc_ci": [
+        0.7662328778394187,
+        0.7825298144696091
+      ],
+      "average_precision_ci": [
+        0.15908080555953896,
+        0.1844817382545669
+      ],
+      "ap_minus_selected_ci": [
+        0.0,
+        0.0
+      ],
+      "uncalibrated_brier": 0.1702146471085975,
+      "uncalibrated_ece": 0.3487188817452061,
+      "at_threshold": {
+        "threshold": 0.12788661345441257,
+        "precision": 0.19217165762791794,
+        "recall": 0.25397320037394827,
+        "f1": 0.21879194630872484,
+        "accuracy": 0.9514348417460092,
+        "tn": 113204,
+        "fp": 3426,
+        "fn": 2394,
+        "tp": 815
+      }
+    },
+    "Rule: past purchases, then carts, then views": {
+      "roc_auc": 0.7687403843371473,
+      "average_precision": 0.1355176121315816
+    }
+  },
+  "test_segments": {
+    "User not in any training snapshot": {
+      "users": 72152,
+      "positive_rate": 0.017574010422441513,
+      "roc_auc": 0.7865269379999171,
+      "average_precision": 0.15051897314408813
+    },
+    "User in a training snapshot": {
+      "users": 47687,
+      "positive_rate": 0.04070291693753014,
+      "roc_auc": 0.736394572877637,
+      "average_precision": 0.1846627695396177
+    },
+    "No purchase in lookback window": {
+      "users": 105792,
+      "positive_rate": 0.01642846339987901,
+      "roc_auc": 0.6973009892424848,
+      "average_precision": 0.044724231887168876
+    },
+    "Purchase in lookback window": {
+      "users": 14047,
+      "positive_rate": 0.10471986901117676,
+      "roc_auc": 0.6806049268037011,
+      "average_precision": 0.293354922487726
+    }
+  }
+}

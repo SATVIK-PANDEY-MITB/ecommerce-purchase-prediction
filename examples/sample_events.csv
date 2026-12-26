@@ -1,0 +1,10 @@
+event_time,event_type,product_id,category_id,category_code,brand,price,user_id,user_session
+2019-11-20 10:00:00 UTC,view,1001,1,electronics.smartphone,brand_a,199.90,1,s1
+2019-11-23 18:00:00 UTC,view,1001,1,electronics.smartphone,brand_a,199.90,1,s2
+2019-11-23 18:04:00 UTC,cart,1001,1,electronics.smartphone,brand_a,199.90,1,s2
+2019-11-12 09:00:00 UTC,view,2002,2,,brand_b,35.00,2,s3
+2019-11-19 08:00:00 UTC,view,1003,1,electronics.smartphone,brand_a,250.00,3,s4
+2019-11-19 08:05:00 UTC,cart,1003,1,electronics.smartphone,brand_a,250.00,3,s4
+2019-11-19 08:09:00 UTC,purchase,1003,1,electronics.smartphone,brand_a,250.00,3,s4
+2019-11-23 20:00:00 UTC,view,1004,1,electronics.smartphone,brand_c,310.00,3,s5
+2019-11-25 12:00:00 UTC,purchase,2002,2,,brand_b,35.00,2,s6

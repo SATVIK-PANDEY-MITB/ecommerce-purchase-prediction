@@ -1,0 +1,59 @@
+{
+  "facts": {
+    "rows": 199183,
+    "users": 178516,
+    "events_per_user": 1.1157711353604158,
+    "positive_rows": 3493,
+    "positive_rows_that_are_the_purchase_event": 3121,
+    "viewed_price_missing_given_positive": 0.8216432865731463,
+    "viewed_price_missing_given_negative": 0.029807348357095406,
+    "purchase_rows_labelled_negative": 0,
+    "test_rows_whose_user_is_in_train": 0.1541782764766423,
+    "users_labelled_negative": 175395,
+    "users_labelled_negative_who_purchased": 65021
+  },
+  "results": {
+    "Saved LightGBM, original split": {
+      "roc_auc": 0.998365966842977,
+      "average_precision": 0.9738780323587013,
+      "brier": 0.0020994225304052402,
+      "n_test": 39837,
+      "test_positive_rate": 0.0175465019956322
+    },
+    "cart_to_purchase_rate alone, no model": {
+      "roc_auc": 0.952074391988555,
+      "average_precision": 0.9058306375303395,
+      "brier": 0.0016944046991490323,
+      "n_test": 39837,
+      "test_positive_rate": 0.0175465019956322
+    },
+    "Retrained without event_type, cart_to_purchase_rate": {
+      "roc_auc": 0.9985513641579764,
+      "average_precision": 0.9736687646608551,
+      "brier": 0.002320643395924459,
+      "n_test": 39837,
+      "test_positive_rate": 0.0175465019956322
+    },
+    "+ purchase-event rows removed": {
+      "roc_auc": 0.9781168020009073,
+      "average_precision": 0.3133281195576684,
+      "brier": 0.006013696003766617,
+      "n_test": 39213,
+      "test_positive_rate": 0.0018871292683548823
+    },
+    "+ no user in both train and test": {
+      "roc_auc": 0.9765313889303192,
+      "average_precision": 0.29275104636477345,
+      "brier": 0.0060208383828197,
+      "n_test": 39199,
+      "test_positive_rate": 0.0018622924054185056
+    },
+    "+ user/session aggregates removed": {
+      "roc_auc": 0.5893054333067945,
+      "average_precision": 0.0027061580982801112,
+      "brier": 0.05633566512981334,
+      "n_test": 39199,
+      "test_positive_rate": 0.0018622924054185056
+    }
+  }
+}
