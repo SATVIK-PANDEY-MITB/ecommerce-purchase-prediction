@@ -1,4 +1,4 @@
-# User Conversion Intelligence
+# E-commerce Purchase Prediction
 
 Predicting which e-commerce users will purchase in the next seven days, using imbalanced clickstream data.
 
@@ -213,8 +213,8 @@ Much of the overall performance comes from separating recent buyers from everyon
 Requires **Python 3.12**.
 
 ```bash
-git clone https://github.com/SATVIK-PANDEY-MITB/User_Conversion_Intelligence.git
-cd User_Conversion_Intelligence
+git clone https://github.com/SATVIK-PANDEY-MITB/ecommerce-purchase-prediction.git
+cd ecommerce-purchase-prediction
 python -m venv .venv
 .venv\Scripts\activate          # Windows
 # source .venv/bin/activate     # macOS / Linux
@@ -271,7 +271,7 @@ The code is released under the [MIT License](LICENSE). The licence does not cove
 
 ## About me
 
-I'm **Satvik Pandey**. I built this project to take a machine learning problem from raw data to a usable model, and to learn how to tell whether a result can be trusted.
+I'm **Satvik Pandey**. I'm interested in machine learning that holds up outside a notebook. This project takes a business problem from raw data to a usable model, and the most valuable lesson was learning to question a result that looked too good.
 
 | Area | In this project |
 |---|---|
